@@ -1,0 +1,10 @@
+rules:
+  - id: hardcoded-google-api-key
+    pattern-regex: AIzaSy[A-Za-z0-9_\-]*
+    message: >-
+      Hardcoded Google API key detected. Remove the literal key from source code
+      and load credentials from environment variables (e.g. GEMINI_API_KEY) or a
+      secret manager instead.
+    languages:
+      - python
+    severity: ERROR

@@ -1,0 +1,17 @@
+{
+  "validate-tool-call": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python .agents/scripts/validate_tool_call.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
